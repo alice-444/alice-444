@@ -1,3 +1,5 @@
+
+
 # 💫 About Me:
 🤝 J’aime bien quand on peut travailler sérieusement sans se prendre trop au sérieux dans l’équipe.<br>⚡ Fun fact 🎮 Quand je ne suis pas devant un IDE, il y a de grandes chances que je sois devant un jeu vidéo.<br>🌙 Team nuit ou team matin ? Officiellement je suis team “ça dépend de la journée d’hier”.
 
@@ -8,8 +10,10 @@
 ![](https://github-readme-stats.vercel.app/api?username=alice-444&theme=calm_pink&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=alice-444&theme=calm_pink&hide_border=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=alice-444&theme=calm_pink&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-![alice-444-space-shooter](https://github.com/user-attachments/assets/9c0756bb-fbac-42d9-b4b9-8206ebe72373)
 
+![alice-444-space-shooter](https://github.com/user-attachments/assets/ed312cbd-6492-4fd2-a46b-d5e58f5f12a2)
+
+![github-user-contribution](https://github.com/user-attachments/assets/6662ba89-05da-48ff-af92-297acb19e6ba)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
